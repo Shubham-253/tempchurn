@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.venv
+node_modules/
+.idea/
+.vscode/
+
+# Models
+models/**/*.pkl
+models/**/*.h5
+models/**/*.pt
+models/**/*.onnx

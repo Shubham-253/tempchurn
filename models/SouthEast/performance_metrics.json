@@ -1,0 +1,196 @@
+{
+  "training_date": "2026-02-02",
+  "train_snapshot": "2025-06-30",
+  "val_snapshot": "2025-09-30",
+  "test_snapshot": "2025-10-24",
+  "train_samples": 83518,
+  "val_samples": 80155,
+  "test_samples": 80662,
+  "n_features": 42,
+  "model_30d": {
+    "val_roc_auc": 0.7394666275586366,
+    "val_accuracy": 0.8646996444388997,
+    "val_precision": 0.2540283203125,
+    "val_recall": 0.3053558327219369,
+    "test_roc_auc": 0.7325266007456228,
+    "test_accuracy": 0.8701247179588902,
+    "test_precision": 0.22166921898928024,
+    "test_recall": 0.28410206084396467,
+    "confusion_matrix": [
+      [
+        68449,
+        6099
+      ],
+      [
+        4377,
+        1737
+      ]
+    ]
+  },
+  "model_60d": {
+    "val_roc_auc": 0.7297928734196004,
+    "val_accuracy": 0.8072983594286071,
+    "val_precision": 0.30757655556391544,
+    "val_recall": 0.3957022553479818,
+    "test_roc_auc": 0.7296487202915933,
+    "test_accuracy": 0.8213533014306613,
+    "test_precision": 0.29316014468924695,
+    "test_recall": 0.3802516528044359,
+    "confusion_matrix": [
+      [
+        62686,
+        8598
+      ],
+      [
+        5812,
+        3566
+      ]
+    ]
+  },
+  "model_90d": {
+    "val_roc_auc": 0.7275459379835478,
+    "val_accuracy": 0.7816106294055268,
+    "val_precision": 0.3509258092958811,
+    "val_recall": 0.43630099444052933,
+    "test_roc_auc": 0.7241527245760967,
+    "test_accuracy": 0.7896283256056136,
+    "test_precision": 0.3133404340300892,
+    "test_recall": 0.41431212041193555,
+    "confusion_matrix": [
+      [
+        58986,
+        10315
+      ],
+      [
+        6654,
+        4707
+      ]
+    ]
+  },
+  "top_features_30d": [
+    {
+      "feature": "days_since_status_change",
+      "importance": 0.10947577420221832
+    },
+    {
+      "feature": "days_since_last_recurring",
+      "importance": 0.10639879435795456
+    },
+    {
+      "feature": "customer_tenure_days",
+      "importance": 0.0884381835163124
+    },
+    {
+      "feature": "billing_to_plan_ratio",
+      "importance": 0.07294177808794546
+    },
+    {
+      "feature": "total_billing_amount",
+      "importance": 0.0650827081835564
+    },
+    {
+      "feature": "total_recurring_amount",
+      "importance": 0.0569573940474556
+    },
+    {
+      "feature": "billing_engagement_score",
+      "importance": 0.04709225873592645
+    },
+    {
+      "feature": "visit_gap_days",
+      "importance": 0.044029579489759524
+    },
+    {
+      "feature": "new_customer_flag",
+      "importance": 0.04257242178164089
+    },
+    {
+      "feature": "payment_streak",
+      "importance": 0.04184113144120667
+    }
+  ],
+  "top_features_60d": [
+    {
+      "feature": "days_since_status_change",
+      "importance": 0.12386862869291121
+    },
+    {
+      "feature": "days_since_last_recurring",
+      "importance": 0.11384578295989332
+    },
+    {
+      "feature": "customer_tenure_days",
+      "importance": 0.09382874431742619
+    },
+    {
+      "feature": "total_billing_amount",
+      "importance": 0.06990133661545438
+    },
+    {
+      "feature": "total_recurring_amount",
+      "importance": 0.06594016605888363
+    },
+    {
+      "feature": "billing_to_plan_ratio",
+      "importance": 0.05666979754856516
+    },
+    {
+      "feature": "new_customer_flag",
+      "importance": 0.055583623811462965
+    },
+    {
+      "feature": "billing_engagement_score",
+      "importance": 0.04349815468100984
+    },
+    {
+      "feature": "payment_streak",
+      "importance": 0.04230708299396786
+    },
+    {
+      "feature": "visit_gap_days",
+      "importance": 0.03882234298922873
+    }
+  ],
+  "top_features_90d": [
+    {
+      "feature": "days_since_status_change",
+      "importance": 0.12699916640365733
+    },
+    {
+      "feature": "days_since_last_recurring",
+      "importance": 0.11534584275498853
+    },
+    {
+      "feature": "customer_tenure_days",
+      "importance": 0.10110492028464658
+    },
+    {
+      "feature": "total_billing_amount",
+      "importance": 0.06963868985688151
+    },
+    {
+      "feature": "total_recurring_amount",
+      "importance": 0.06887694899555852
+    },
+    {
+      "feature": "billing_to_plan_ratio",
+      "importance": 0.05583002600927536
+    },
+    {
+      "feature": "new_customer_flag",
+      "importance": 0.05559930255945508
+    },
+    {
+      "feature": "billing_engagement_score",
+      "importance": 0.03919980565476806
+    },
+    {
+      "feature": "visit_gap_days",
+      "importance": 0.0391887984455208
+    },
+    {
+      "feature": "payment_streak",
+      "importance": 0.03865615158700907
+    }
+  ]
+}
